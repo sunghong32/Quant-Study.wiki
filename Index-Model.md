@@ -1,2 +1,7 @@
-## Summary
-지수 모델 분석을 위한 기록입니다.
+## Data
+fred api
+https://fred.stlouisfed.org/docs/api/api_key.html
+https://github.com/mortada/fredapi
+
+인베스팅닷컴 크롤링 lib
+https://github.com/alvarobartt/investpy
